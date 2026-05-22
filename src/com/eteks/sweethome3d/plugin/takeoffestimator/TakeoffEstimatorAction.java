@@ -19,8 +19,8 @@ public class TakeoffEstimatorAction extends PluginAction {
 
     @Override
     public void execute() {
-        // Launch the estimation dialog with the current Home data model and controller
-        TakeoffEstimatorDialog dialog = new TakeoffEstimatorDialog(plugin.getHome(), plugin.getHomeController());
+        // Launch the estimation dialog with the current Home data model, controller, and user preferences
+        TakeoffEstimatorDialog dialog = new TakeoffEstimatorDialog(plugin.getHome(), plugin.getHomeController(), plugin.getUserPreferences());
         dialog.setVisible(true);
     }
 }
